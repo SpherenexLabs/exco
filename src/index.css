@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
+
+:root {
+  --text: #3d4e61;
+  --text-h: #0c1b30;
+  --bg: #f2f8fa;
+  --border: #bfd4df;
+  --code-bg: #edf4f8;
+  --accent: #0891b2;
+  --accent-bg: rgba(8, 145, 178, 0.1);
+  --accent-border: rgba(8, 145, 178, 0.42);
+  --social-bg: rgba(237, 244, 248, 0.7);
+  --shadow:
+    rgba(15, 23, 42, 0.12) 0 12px 24px -10px,
+    rgba(15, 23, 42, 0.08) 0 8px 14px -10px;
+
+  --sans: 'Manrope', 'Segoe UI', sans-serif;
+  --heading: 'Outfit', 'Trebuchet MS', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.1px;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 4% 10%, #caebf5 0%, transparent 30%),
+    radial-gradient(circle at 96% 2%, #ffe7bf 0%, transparent 28%),
+    linear-gradient(180deg, #f7fcff, #edf5f8);
+}
+
+#root {
+  width: min(1200px, 100%);
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: clamp(38px, 4.4vw, 64px);
+  letter-spacing: -1.8px;
+  line-height: 1.05;
+  margin: 0;
+  @media (max-width: 1024px) {
+    font-size: 34px;
+  }
+}
+h2 {
+  font-size: 30px;
+  line-height: 1.15;
+  letter-spacing: -0.3px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 24px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
